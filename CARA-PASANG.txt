@@ -1,0 +1,17 @@
+CARA PASANG ALOKASI DI VERCEL
+
+Isi folder ini: index.html (halamannya), favicon.svg (ikon tab), vercel.json (pengaturan), robots.txt.
+
+Cara paling mudah (lewat GitHub, tanpa coding):
+1. Buka github.com, login, tekan New repository, beri nama alokasi-web, tekan Create.
+2. Di halaman repo, tekan "uploading an existing file", seret SEMUA isi folder ini, lalu tekan Commit changes.
+3. Buka vercel.com, login dengan akun GitHub yang sama.
+4. Tekan Add New > Project, pilih repo alokasi-web, tekan Import.
+5. Biarkan semua pengaturan apa adanya (Framework: Other), tekan Deploy.
+6. Tunggu sekitar 30 detik. Vercel memberi alamat seperti alokasi-web.vercel.app.
+
+Pasang domain sendiri: Vercel > Project > Settings > Domains > Add.
+Ubah isi halaman nanti: ganti index.html di GitHub, Vercel memperbarui otomatis.
+
+Yang perlu diganti sebelum dibagikan:
+- Link tombol beli: sekarang https://lynk.id/kevinaryatama. Cari tulisan itu di index.html, ganti dengan link produk Alokasi.

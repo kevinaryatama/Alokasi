@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keamanan dan privasi Alokasi</title>
+<meta name="description" content="Izin apa saja yang diminta Alokasi, apa yang tidak bisa dibuka, data apa yang disimpan penjual, dan cara mencabut izinnya.">
+<meta name="theme-color" content="#0A2E6E">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A2E6E;--cream:#F2EBDC;--card:#FFFDF8;--ink:#14213D;--muted:#4F5566;--line:#D9CFB8;--orange:#F69551;--green:#1B7A55;--red:#A63A1E;color-scheme:light}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.7 Montserrat,system-ui,-apple-system,'Segoe UI',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--navy);font-weight:700}a:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:4px}
+.w{max-width:760px;margin:0 auto;padding:0 22px}
+header{border-bottom:1px solid var(--line)}header .w{max-width:1120px;display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+.lgo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:19px;color:var(--ink);letter-spacing:-.02em}.lgo i{width:36px;height:36px;border-radius:11px;background:var(--navy);display:grid;place-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:14px 24px;font-weight:800;font-size:15px;text-decoration:none;min-height:46px}
+.btn.o{background:var(--orange);color:var(--ink)}.btn.g{border:1.5px solid var(--navy);color:var(--navy)}header .btn{padding:10px 18px;font-size:13.5px;min-height:42px}
+main{padding:56px 0 72px}h1{margin:0;color:var(--navy);font-size:clamp(32px,5vw,48px);line-height:1.1;letter-spacing:-.035em;font-weight:800;text-wrap:balance}
+.lead{font-size:18px;color:var(--muted);margin:20px 0 0}
+h2{color:var(--navy);font-size:24px;line-height:1.25;letter-spacing:-.02em;margin:56px 0 12px;font-weight:800}p{margin:0 0 14px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:16px;overflow:hidden;margin-top:18px}caption{text-align:left;font-size:14px;color:var(--muted);padding-bottom:10px;caption-side:top}
+th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px;line-height:1.55}tr:last-child>*{border-bottom:0}th{font-weight:700}
+td{white-space:nowrap;font-weight:800;text-align:right}.y{color:var(--green)}.n{color:var(--red)}th small{display:block;font-weight:500;color:var(--muted);font-size:14px}
+ul,ol{margin:0 0 14px;padding-left:22px}li{margin-bottom:8px}li::marker{color:var(--navy);font-weight:800}
+.act{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px;padding:22px 0 34px}
+@media(max-width:480px){th,td{padding:13px 14px}.act .btn{width:100%}}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="lgo" href="/"><i><svg width="28" height="28" viewBox="0 0 120 120" aria-hidden="true"><circle cx="54" cy="61" r="24" fill="none" stroke="#fff" stroke-width="15"/><path d="M30 61 A24 24 0 0 1 54 37" fill="none" stroke="#F69551" stroke-width="15"/><path d="M85 31 V91" stroke="#fff" stroke-width="15" stroke-linecap="round"/></svg></i>Alokasi</a><a class="btn g" href="/demo.html">Coba demo</a></div></header>
+<main><div class="w">
+<h1>Apa yang bisa dan tidak bisa dibuka Alokasi</h1>
+<p class="lead">Wajar kalau kamu ragu memasukkan akun Google pribadi ke aplikasi baru. Halaman ini menjelaskan izinnya satu per satu, supaya kamu bisa memutuskan sendiri.</p>
+
+<h2>Izin yang diminta</h2>
+<p>Kamu login di halaman Google, bukan di halaman Alokasi. Password kamu tidak pernah masuk ke Alokasi.</p>
+<table><caption>Yang bisa dibuka Alokasi setelah kamu memberi izin</caption><tbody>
+<tr><th scope="row">Alamat email kamu<small>Untuk mencocokkan akun dengan kode pembelian</small></th><td class="y">Bisa</td></tr>
+<tr><th scope="row">File "Alokasi - namamu"<small>Dibuat aplikasi di Google Drive kamu</small></th><td class="y">Bisa</td></tr>
+<tr><th scope="row">Password Google</th><td class="n">Tidak bisa</td></tr>
+<tr><th scope="row">Isi Gmail dan kontak</th><td class="n">Tidak bisa</td></tr>
+<tr><th scope="row">Foto dan file lain di Drive</th><td class="n">Tidak bisa</td></tr>
+<tr><th scope="row">Rekening bank dan e-wallet<small>Semua angka kamu catat sendiri</small></th><td class="n">Tidak bisa</td></tr>
+</tbody></table>
+
+<h2>Kenapa muncul tulisan "Unverified"</h2>
+<p>Artinya Google belum memverifikasi aplikasi ini. Alokasi dibuat oleh Kevin Aryatama, bukan oleh Google. Sebelum menekan Continue, cek daftar izinnya: harus hanya dua, yaitu alamat email dan file yang dipakai bersama Alokasi. Kalau yang muncul lebih dari itu, jangan dilanjutkan dan kabari aku.</p>
+
+<h2>Di mana catatanmu disimpan</h2>
+<ul>
+<li><b>Google Drive kamu.</b> Transaksi, saldo, hutang, dan PIN ada di file Alokasi milikmu. Siapa pun yang kamu beri akses ke file itu bisa melihat isinya.</li>
+<li><b>HP atau laptop kamu.</b> Salinan data terakhir dan PIN disimpan di browser supaya aplikasi cepat terbuka. Jangan masuk dari perangkat milik orang lain.</li>
+</ul>
+<p>Alokasi tidak mengirim isi catatan keuanganmu ke Kevin atau ke pihak lain. Aplikasi ini juga tidak memasang iklan.</p>
+
+<h2>Data yang disimpan penjual</h2>
+<ul>
+<li>Alamat email yang dipakai mengaktifkan kode, dan waktu aktivasinya.</li>
+<li>Nama, nomor WhatsApp, harga, dan tanggal pembelian, untuk mengirim kode dan membantu kalau ada kendala.</li>
+<li>Kalau kamu bertanya sebelum membeli, nama, nomor, dan catatan singkat soal pertanyaanmu bisa dicatat untuk ditindaklanjuti.</li>
+</ul>
+<p>Data ini tidak dijual. Pembayaran diproses oleh Lynk.id dan mengikuti kebijakan mereka. Mau datamu dihapus? Kirim permintaan lewat WhatsApp. Setelah emailmu dihapus, kode pembelian tidak lagi terhubung ke akunmu.</p>
+
+<h2>Cara mencabut izin</h2>
+<ol>
+<li>Buka <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">myaccount.google.com/connections</a>.</li>
+<li>Pilih Alokasi, lalu hapus aksesnya.</li>
+<li>Kalau catatannya juga tidak diperlukan, hapus file "Alokasi - namamu" dari Drive kamu.</li>
+</ol>
+<p>Setelah izin dicabut, aplikasi tidak bisa membuka file itu lagi. Filenya tetap ada di Drive sampai kamu menghapusnya sendiri.</p>
+
+<h2>Masih ragu? Mulai dari yang paling aman</h2>
+<ul>
+<li><b>Coba demonya.</b> Tanpa login dan tanpa email. Isinya data contoh, dan catatan di demo tidak dikirim ke mana pun.</li>
+<li><b>Pakai akun Google terpisah.</b> Buat akun baru khusus keuangan, jadi email utamamu tidak tersentuh.</li>
+<li><b>Nyalakan verifikasi 2 langkah</b> di akun Google kamu, apa pun aplikasi yang kamu pakai.</li>
+</ul>
+<div class="act"><a class="btn o" href="/demo.html">Coba demo tanpa login</a><a class="btn g" href="https://wa.me/6285123365932?text=Halo%20Kak%20Kevin%2C%20aku%20mau%20tanya%20soal%20keamanan%20Alokasi" target="_blank" rel="noopener">Tanya lewat WhatsApp</a></div>
+</div></main>
+<footer><div class="w">Dibuat oleh Kevin Aryatama. Berlaku sejak 23 Desember 2026. Kalau ada perubahan izin atau data yang disimpan, halaman ini akan diperbarui.</div></footer>
+</body></html>
